@@ -12,7 +12,8 @@ Most recently I was founding engineer at Megapot, a USDC lottery protocol on Bas
 
 I'm open to my next role, remote. [hello@mikes.email](mailto:hello@mikes.email)
 
-[builtbygoat.dev](https://builtbygoat.dev) · [X @buildagoat](https://x.com/buildagoat) · [BuiltByGoat](https://github.com/BuiltByGoat)
+Website: [builtbygoat.dev](https://builtbygoat.dev)<br>
+X: [@buildagoat](https://x.com/buildagoat)
 <!-- LinkedIn (stale, kept off on purpose): https://linkedin.com/in/mikeboremi -->
 
 ### What I build
