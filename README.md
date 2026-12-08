@@ -28,7 +28,7 @@ A fleet of bots across three accounts that file issues, review each other's PRs 
 TypeScript APIs and data models, blockchain indexing and event pipelines, wallets and USDC payments on Base.
 </td>
 <td width="33%" valign="top">
-<b>Regulated and cheap</b><br>
+<b>Regulation / Compliance</b><br>
 KYC/AML and gaming compliance, FedRAMP pipelines, HSMs and PKI. Then ship it through a home server orchestrator that runs CI and wakes the right bot for each job.
 </td>
 </tr>
@@ -48,7 +48,6 @@ KYC/AML and gaming compliance, FedRAMP pipelines, HSMs and PKI. Then ship it thr
 | --- | --- |
 | [office-work-bus](https://github.com/mikeyb/office-work-bus) *(publishing soon)* | How my bot fleet runs: labels route work, a stdlib Python poller wakes one bot by webhook, and nothing merges without a second bot's review at the head commit. |
 | [BotYourBiz](https://botyourbiz.com) | My business. We set up and tune AI bot workflows for small businesses at fixed prices, and nothing sends without the owner's OK. |
-| [base.christmas](https://base.christmas) | An onchain advent tree on Base: claim one free ornament a day from Dec 12 to 25 and wrap ornaments as gifts for friends. Agents can pay over x402. |
 | [soMAD.city](https://somad.city) | A free cyberpunk hacker RPG that runs in the browser. Waitlist open. |
 | [ownmy.email](https://ownmy.email) *(coming soon)* | Privacy-first email: your own domain and a unique address for every site. |
 | GoatGrows *(in progress)* | A hydroponics grow: an ESP32 posts pH, EC, ORP and water temp every 15 seconds to a home server that logs it and backs it up nightly. |
